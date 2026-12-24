@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Compute the WCAG contrast ratio between two opaque hex colors.
+"""Compute the WCAG contrast ratio of one or several pairs of opaque hex colors.
 
-Usage: python3 contrast.py "#4B5563" "#FFFFFF"
-Exit code: 0 if normal text passes AA, 1 if not, 2 if the input is invalid.
+Usage: python3 contrast.py TEXT BACKGROUND [TEXT BACKGROUND ...]
+Example: python3 contrast.py "#4B5563" "#FFFFFF" "#1D2FA8" "#C3D3C6"
+Exit code: 0 if every pair passes AA for normal text, 1 if not, 2 if the input is invalid.
 """
 import re
 import sys
@@ -29,20 +30,21 @@ def contrast(a, b):
 
 
 def main(args):
-    if len(args) != 2:
+    if not args or len(args) % 2:
         print(__doc__, file=sys.stderr)
         return 2
     try:
-        ratio = contrast(*args)
+        pairs = [(a, b, contrast(a, b)) for a, b in zip(args[::2], args[1::2])]
     except ValueError as error:
         print(error, file=sys.stderr)
         return 2
-    # Truncated, never rounded up: 4.499 must not display as 4.50.
-    print(f"Contrast {args[0]} / {args[1]}: {int(ratio * 100 + 1e-9) / 100:.2f}:1")
-    for name, threshold in (("Normal text AA", 4.5), ("Large text and components AA", 3),
-                            ("Normal text AAA", 7)):
-        print(f"  {'PASS' if ratio >= threshold else 'FAIL'} {name} ({threshold}:1)")
-    return 0 if ratio >= 4.5 else 1
+    for a, b, ratio in pairs:
+        # Truncated, never rounded up: 4.499 must not display as 4.50.
+        print(f"Contrast {a} / {b}: {int(ratio * 100 + 1e-9) / 100:.2f}:1")
+        for name, threshold in (("Normal text AA", 4.5), ("Large text and components AA", 3),
+                                ("Normal text AAA", 7)):
+            print(f"  {'PASS' if ratio >= threshold else 'FAIL'} {name} ({threshold}:1)")
+    return 0 if all(ratio >= 4.5 for _, _, ratio in pairs) else 1
 
 
 if __name__ == "__main__":
