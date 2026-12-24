@@ -1,5 +1,7 @@
 # Fundamentals
 
+The short version, enough for most pages. Each topic has its own detailed file, listed in SKILL.md.
+
 Values marked "guideline" are starting points to adjust by eye. Those marked WCAG are level AA requirements.
 
 | Principle | What it brings | Question to ask |

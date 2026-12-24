@@ -12,10 +12,22 @@ A movement is a response to a context, not a filter. Borrow a composition rule o
 | Art Deco (1920s-1930s) | Symmetry, decorative geometry | Luxury, hospitality | Clichéd gilding |
 | Swiss Style (1950s) | Grid, sans-serif, controlled asymmetry | Professional tools, finance | Coldness, anonymity |
 | Functionalism, minimalism | No excess, precision | Product, tools | Emptiness without an idea |
-| Postmodernism | Deconstructed grid, quotation, expression | Culture, fashion | Legibility |
+| Postmodernism (1970s-1980s) | Deconstructed grid, quotation, expression | Culture, fashion | Legibility |
 | Memphis (1980s) | Bold colors, playful patterns | Youth, events | Visual fatigue |
+| Arts and Crafts (late 19th century) | Craft, plant patterns, honest materials | Craft, publishing, food | Nostalgia |
+| Art Nouveau (around 1890-1910) | Organic lines, integrated lettering | Beauty, culture, drinks | Ornament over reading |
+| Futurism (from 1909) | Speed, exploded typography | Sport, music, events | Links with Italian fascism |
+| Modernism (20th century) | Clarity, structure, rejection of ornament | Institutions, products | Treated as neutral when it is a style |
+| International Style (1920s-1930s) | Volume, regularity, glass and steel | Architecture, real estate | Coldness |
+| Surrealism (from 1924) | Unexpected associations, dream | Fashion, culture, perfume | Obscure message |
+| Brutalism (1950s-1970s) | Raw material, mass, visible structure | Architecture, culture | Confused with neglect |
+| Pop Art (1950s-1960s) | Mass culture, flat colors, repetition | Consumer goods, events | Warhol or comic-strip pastiche |
+| Op Art (1960s) | Optical illusion, vibration | Music, posters | Discomfort, accessibility |
+| Punk (1970s) | Collage, photocopy, cut-out letters | Music, activism | Rebellion as decoration |
+| Grunge (1990s) | Texture, layering, damaged type | Music, skate, fashion | Legibility |
+| Cyberpunk (from the 1980s) | Night, neon, dense interfaces | Gaming, fiction | Cliché, fatigue |
 
-Also worth exploring, depending on the subject: Arts and Crafts, Art Nouveau, Modernism, International Style, architectural Brutalism, Pop Art, Op Art, punk, grunge, Futurism, Surrealism, Japanese minimalism, wabi-sabi, cyberpunk, experimental editorial design.
+Two approaches cross periods: **wabi-sabi**, a Japanese aesthetic attentive to imperfection and the passing of time, and **experimental editorial design**, where layout interprets the text. Dates are landmarks; movements overlap.
 
 ## Digital styles
 
