@@ -20,7 +20,22 @@ Reply and write interface copy in the user's language unless they ask otherwise.
 | Add accounts, data or payments | Create + server | [production-ready](references/production-ready.md) |
 | Build the 150-template collection or the knowledge library | Full program | [collection-program](references/collection-program.md) |
 
-Read only the files you need. A small tweak calls for neither research nor a score out of 100. Open the full program only if the user explicitly mentions that collection.
+Then open the detailed rules for the topic at hand:
+
+| Topic | Rules |
+|---|---|
+| Hierarchy, Gestalt, grid, responsive | [layout](references/layout.md) |
+| Choosing and setting type | [typography](references/typography.md) |
+| Palette, contrast, dark mode | [color](references/color.md) |
+| Usability, laws of UX, structure, flows | [ux](references/ux.md) |
+| Buttons, forms, navigation, modals, tables | [components](references/components.md) |
+| WCAG 2.2, keyboard, screen readers | [accessibility](references/accessibility.md) |
+| Identity, logo, icons, photos, story | [brand-and-imagery](references/brand-and-imagery.md) |
+| Headlines, buttons, errors, microcopy | [content](references/content.md) |
+| Tokens, shared components, platforms | [design-systems](references/design-systems.md) |
+| Charts and dashboards | [data-visualization](references/data-visualization.md) |
+
+Read only the files you need, usually two to four. When rules conflict, the order is: safety and accessibility, then the user's task, then the brand, then style. A small tweak calls for neither research nor a score out of 100. Open the full program only if the user explicitly mentions that collection.
 
 In every case, the existing brand and design system take precedence over this skill's preferences.
 
