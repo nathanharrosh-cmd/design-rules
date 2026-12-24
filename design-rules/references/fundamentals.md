@@ -50,6 +50,9 @@ Proximity, similarity, continuity, closure, figure-ground and common region. Bef
 - One main action per screen, named for its outcome: "Book a table" rather than "Submit".
 - Put help and errors next to the field concerned, say how to fix them, keep what was typed.
 - Touch targets: 24 × 24 px minimum (WCAG 2.2, with exceptions); comfort guideline: 44 × 44.
+- Buttons and fields do not inherit the page's font: set family, size and weight explicitly, then compare them on screen.
+- `display: grid` or `flex` on an element overrides its `hidden` attribute. Add `[hidden] { display: none !important; }`.
+- An empty state says what is happening and removes the controls that can no longer work.
 - Prefer native HTML elements; a custom component must reproduce their keyboard behavior.
 - WCAG: content usable at 320 px wide without horizontal scrolling, except for cases such as tables and maps.
 
